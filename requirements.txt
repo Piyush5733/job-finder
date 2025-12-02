@@ -1,0 +1,9 @@
+streamlit
+pymupdf 
+python-dotenv
+apify-client
+python-dotenv
+PyMuPDF
+groq
+requests
+beautifulsoup4
